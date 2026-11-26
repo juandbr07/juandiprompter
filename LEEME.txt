@@ -1,4 +1,4 @@
-JUANDIPROMPTER 2.0 FINAL (versión técnica 2.0.2)
+JUANDIPROMPTER 2.0 FINAL (versión técnica 2.0.3)
 
 Exporta una copia de tus guiones y sube los siete archivos al mismo repositorio de GitHub Pages. No cambies Supabase. Se conservan las claves y rutas anteriores.
 
@@ -8,3 +8,6 @@ Juandi Pace: Inicio o Ajustes > Calibrar mi velocidad. Pruebas de 70, 140, 280 p
 Prueba en PC y iPhone; conserva la beta anterior como respaldo. Las fuentes externas tienen alternativa de sistema offline. No se necesita contratar otra API.
 
 Menú: Colapsar al final; en horizontal móvil usa barra lateral y en vertical conserva la barra inferior.
+
+
+2.0.3: En Control remoto, conecta con el receptor y usa Espacio, flechas, Home, F, +/−, PageUp/PageDown. Los atajos se pueden personalizar en la sección del mando. Mantén la página visible. Los controles Bluetooth deben emitir teclas compatibles. La pantalla de lectura también debe estar actualizada a 2.0.3. No se modifica Supabase.

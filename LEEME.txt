@@ -11,3 +11,7 @@ Menú: Colapsar al final; en horizontal móvil usa barra lateral y en vertical c
 
 
 2.0.3: En Control remoto, conecta con el receptor y usa Espacio, flechas, Home, F, +/−, PageUp/PageDown. Los atajos se pueden personalizar en la sección del mando. Mantén la página visible. Los controles Bluetooth deben emitir teclas compatibles. La pantalla de lectura también debe estar actualizada a 2.0.3. No se modifica Supabase.
+
+2.1.0 — Flujo de grabación
+Antes de actualizar, exporta una copia de la biblioteca. Ejecuta actualizar-supabase.sql en el SQL Editor del proyecto existente para permitir los nuevos comandos; no cambia datos ni políticas de acceso. Publica los siete archivos originales actualizados (no es necesario publicar el SQL). Actualiza ambos dispositivos.
+En el lector: Editar texto abre un editor rápido con borrador local, Guardar o Cancelar. Finalizar grabación reutiliza Grabados (o la crea al primer uso), registra fecha y abre la carpeta. Desde la biblioteca puedes deshacer la finalización. Mover permite elegir una carpeta. La posición se conserva como porcentaje aproximado al editar. La sincronización de biblioteca sigue ocurriendo al regresar a la biblioteca. Los nuevos controles remotos ajustan guía, ancho, cuenta regresiva y espejo; pausan la lectura antes de aplicar. Verificación realizada: sintaxis JavaScript; falta prueba en navegadores y Supabase real.

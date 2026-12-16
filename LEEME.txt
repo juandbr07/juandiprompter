@@ -1,1 +1,2 @@
-Web 2.4.1. Desde Web 2.4.0 reemplazar index.html, sw.js, version.json, icon-192.png, icon-512.png. No es necesario modificar manifest.json ni ejecutar SQL. Identidad visual del icono iOS en web/PWA. Remote Library sin cambios. Ctrl+F5 tras despliegue y comprobar versión. No borrar datos del sitio. Probar PWA y offline en el PC.
+JuandiPrompter Web 2.4.2 — Precision Pace.
+Desde web 2.4.1 reemplazar index.html, sw.js y version.json. Commit/push, esperar despliegue y Ctrl+F5. No borrar datos del sitio. Sin SQL ni cambios al manifest/iconos. Lector local y Remote Pro: pasos de 1 ppm; receptores antiguos conservan ±5 en botones clásicos. iOS recomendado: 3.2.1 build 14.

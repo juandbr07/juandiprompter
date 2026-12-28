@@ -1,2 +1,2 @@
-JuandiPrompter Web 2.4.2 — Precision Pace.
-Desde web 2.4.1 reemplazar index.html, sw.js y version.json. Commit/push, esperar despliegue y Ctrl+F5. No borrar datos del sitio. Sin SQL ni cambios al manifest/iconos. Lector local y Remote Pro: pasos de 1 ppm; receptores antiguos conservan ±5 en botones clásicos. iOS recomendado: 3.2.1 build 14.
+JuandiPrompter Web 2.5.0 — Smart Retake.
+Desde 2.4.2 reemplazar index.html, sw.js, version.json y añadir retake-core.js. Mantener el dominio, manifest e iconos. Los cuatro archivos se despliegan juntos. La migración Supabase v5 únicamente es necesaria para configurar la reproducción continua desde el mando. El lector local funciona sin ella.

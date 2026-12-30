@@ -1,0 +1,394 @@
+[
+  {
+    "command": "set:width:45",
+    "valid": true
+  },
+  {
+    "command": "set:width:100",
+    "valid": true
+  },
+  {
+    "command": "set:width:44",
+    "valid": false
+  },
+  {
+    "command": "set:width:101",
+    "valid": false
+  },
+  {
+    "command": "set:size:16",
+    "valid": true
+  },
+  {
+    "command": "set:size:44",
+    "valid": true
+  },
+  {
+    "command": "set:size:15",
+    "valid": false
+  },
+  {
+    "command": "set:size:45",
+    "valid": false
+  },
+  {
+    "command": "set:height:15",
+    "valid": true
+  },
+  {
+    "command": "set:height:48",
+    "valid": true
+  },
+  {
+    "command": "set:height:14",
+    "valid": false
+  },
+  {
+    "command": "set:height:49",
+    "valid": false
+  },
+  {
+    "command": "set:position:0",
+    "valid": true
+  },
+  {
+    "command": "set:position:100",
+    "valid": true
+  },
+  {
+    "command": "set:position:-1",
+    "valid": false
+  },
+  {
+    "command": "set:position:101",
+    "valid": false
+  },
+  {
+    "command": "set:opacity:10",
+    "valid": true
+  },
+  {
+    "command": "set:opacity:90",
+    "valid": true
+  },
+  {
+    "command": "set:opacity:9",
+    "valid": false
+  },
+  {
+    "command": "set:opacity:91",
+    "valid": false
+  },
+  {
+    "command": "set:guidePos:10",
+    "valid": true
+  },
+  {
+    "command": "set:guidePos:90",
+    "valid": true
+  },
+  {
+    "command": "set:guidePos:9",
+    "valid": false
+  },
+  {
+    "command": "set:guidePos:91",
+    "valid": false
+  },
+  {
+    "command": "set:guideThickness:10",
+    "valid": true
+  },
+  {
+    "command": "set:guideThickness:50",
+    "valid": true
+  },
+  {
+    "command": "set:guideThickness:9",
+    "valid": false
+  },
+  {
+    "command": "set:guideThickness:51",
+    "valid": false
+  },
+  {
+    "command": "set:guideOpacity:15",
+    "valid": true
+  },
+  {
+    "command": "set:guideOpacity:100",
+    "valid": true
+  },
+  {
+    "command": "set:guideOpacity:14",
+    "valid": false
+  },
+  {
+    "command": "set:guideOpacity:101",
+    "valid": false
+  },
+  {
+    "command": "set:guideFull:0",
+    "valid": true
+  },
+  {
+    "command": "set:guideFull:1",
+    "valid": true
+  },
+  {
+    "command": "set:guideFull:-1",
+    "valid": false
+  },
+  {
+    "command": "set:guideFull:2",
+    "valid": false
+  },
+  {
+    "command": "set:guide:0",
+    "valid": true
+  },
+  {
+    "command": "set:guide:1",
+    "valid": true
+  },
+  {
+    "command": "set:guide:-1",
+    "valid": false
+  },
+  {
+    "command": "set:guide:2",
+    "valid": false
+  },
+  {
+    "command": "set:mirror:0",
+    "valid": true
+  },
+  {
+    "command": "set:mirror:1",
+    "valid": true
+  },
+  {
+    "command": "set:mirror:-1",
+    "valid": false
+  },
+  {
+    "command": "set:mirror:2",
+    "valid": false
+  },
+  {
+    "command": "set:speed:60",
+    "valid": true
+  },
+  {
+    "command": "set:speed:260",
+    "valid": true
+  },
+  {
+    "command": "set:speed:59",
+    "valid": false
+  },
+  {
+    "command": "set:speed:261",
+    "valid": false
+  },
+  {
+    "command": "set:lead:0",
+    "valid": true
+  },
+  {
+    "command": "set:lead:15",
+    "valid": true
+  },
+  {
+    "command": "set:lead:-1",
+    "valid": false
+  },
+  {
+    "command": "set:lead:16",
+    "valid": false
+  },
+  {
+    "command": "set:smooth:0",
+    "valid": true
+  },
+  {
+    "command": "set:smooth:100",
+    "valid": true
+  },
+  {
+    "command": "set:smooth:-1",
+    "valid": false
+  },
+  {
+    "command": "set:smooth:101",
+    "valid": false
+  },
+  {
+    "command": "set:rewind:0",
+    "valid": true
+  },
+  {
+    "command": "set:rewind:1",
+    "valid": true
+  },
+  {
+    "command": "set:rewind:-1",
+    "valid": false
+  },
+  {
+    "command": "set:rewind:2",
+    "valid": false
+  },
+  {
+    "command": "set:horizontalPosition:0",
+    "valid": true
+  },
+  {
+    "command": "set:horizontalPosition:100",
+    "valid": true
+  },
+  {
+    "command": "set:horizontalPosition:-1",
+    "valid": false
+  },
+  {
+    "command": "set:horizontalPosition:101",
+    "valid": false
+  },
+  {
+    "command": "set:block:1",
+    "valid": true
+  },
+  {
+    "command": "set:block:99999",
+    "valid": true
+  },
+  {
+    "command": "set:block:0",
+    "valid": false
+  },
+  {
+    "command": "set:block:100000",
+    "valid": false
+  },
+  {
+    "command": "set:retake:0",
+    "valid": true
+  },
+  {
+    "command": "set:retake:1",
+    "valid": true
+  },
+  {
+    "command": "set:retake:-1",
+    "valid": false
+  },
+  {
+    "command": "set:retake:2",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:0",
+    "valid": true
+  },
+  {
+    "command": "set:retakeDelay:1",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:2",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:3",
+    "valid": true
+  },
+  {
+    "command": "set:retakeDelay:4",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:5",
+    "valid": true
+  },
+  {
+    "command": "set:retakeDelay:6",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:7",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:8",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:9",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:10",
+    "valid": true
+  },
+  {
+    "command": "set:retakeDelay:11",
+    "valid": false
+  },
+  {
+    "command": "set:speed:180",
+    "valid": true
+  },
+  {
+    "command": "set:speed:181",
+    "valid": true
+  },
+  {
+    "command": "set:speed:182",
+    "valid": true
+  },
+  {
+    "command": "set:speed:183",
+    "valid": true
+  },
+  {
+    "command": "set:speed:184",
+    "valid": true
+  },
+  {
+    "command": "set:speed:185",
+    "valid": true
+  },
+  {
+    "command": "set:retake:00",
+    "valid": false
+  },
+  {
+    "command": "set:retakeDelay:03",
+    "valid": false
+  },
+  {
+    "command": "set:speed:180.5",
+    "valid": false
+  },
+  {
+    "command": "set:speed:NaN",
+    "valid": false
+  },
+  {
+    "command": "set:unknown:1",
+    "valid": false
+  },
+  {
+    "command": "set:block:0",
+    "valid": false
+  },
+  {
+    "command": "set:speed:+180",
+    "valid": false
+  },
+  {
+    "command": "set:speed:180:1",
+    "valid": false
+  }
+]

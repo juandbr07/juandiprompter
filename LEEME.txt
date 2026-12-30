@@ -1,2 +1,6 @@
-JuandiPrompter Web 2.5.0 — Smart Retake.
-Desde 2.4.2 reemplazar index.html, sw.js, version.json y añadir retake-core.js. Mantener el dominio, manifest e iconos. Los cuatro archivos se despliegan juntos. La migración Supabase v5 únicamente es necesaria para configurar la reproducción continua desde el mando. El lector local funciona sin ella.
+JuandiPrompter Web 2.5.1 — Reliability (candidato).
+Cerrar todas las pestañas/PWA anteriores y exportar copia antes del despliegue.
+El nuevo almacenamiento conserva las claves anteriores por recuperación y exige
+Web Locks (Chrome/Edge/Safari compatibles en HTTPS). Segunda pestaña: solo lectura.
+Desplegar index.html, sw.js, reliability-core.js y version.json juntos.
+Mantener retake-core.js, manifest, iconos y dominio existentes. Sin migración SQL.

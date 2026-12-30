@@ -1,1 +1,1 @@
-{"version":"2.5.0","notes":"Smart Retake, repetición continua configurable, cuenta regresiva centrada y ajustes remotos."}
+{"version":"2.5.1","notes":"Reliability: biblioteca transaccional local, validación, recuperación de conflictos, pausa prioritaria y Smart Retake."}

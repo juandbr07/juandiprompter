@@ -26,6 +26,26 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    remoteUI();remoteRender(remoteRow);
   });
   assert.equal(await page.locator('#psRemoteProgress').evaluate(e=>e.value),36);
+  // Real browser: distinguish zero from unknown, and ensure collapsed logs remain lazy.
+  const perf=await page.evaluate(()=>{
+   const old=remoteRow;
+   const r={...old,state:{...old.state,progress:0}};
+   remoteRender({...r,state:{...r.state,progress:undefined}});
+   const unknown=!$('psRemoteProgress').hasAttribute('value');
+   remoteRender(r);
+   const zero=$('psRemoteProgress').hasAttribute('value')&&$('psRemoteProgress').value===0;
+   const logs=$('rsLogsFold');logs.open=false;
+   rsEvents=[{time:'10:00',text:'QA event',level:'error',count:1}];
+   $('rsLog').replaceChildren();
+   rsRenderLog();
+   const closed=$('rsLog').childElementCount===0&&$('psRemoteAlerts').textContent.includes('1 error');
+   logs.open=true;rsRenderLog();
+   const opened=$('rsLog').childElementCount===1;
+   rsEvents=[];logs.open=false;rsRenderLog();remoteRender(old);
+   return {unknown,zero,closed,opened};
+  });
+  assert.deepEqual(perf,{unknown:true,zero:true,closed:true,opened:true});
+
   await page.locator('#psRemoteCompact').click();
   assert.equal(await page.locator('#psRemoteCompact').getAttribute('aria-pressed'),'true');
   assert.equal(await page.locator('.psAdvanced').isVisible(),false);
@@ -44,7 +64,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await page.reload();await page.waitForFunction(()=>relWriter);
   assert.ok(await page.evaluate(()=>scripts.some(s=>s.name==='Guion Production')));
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
-  assert.ok(await page.evaluate(async()=>Boolean(await (await caches.open('juandiprompter-v2.6.0')).match('./index.html'))));
+  assert.ok(await page.evaluate(async()=>Boolean(await (await caches.open('juandiprompter-v2.6.1')).match('./index.html'))));
   assert.deepEqual(errors,[]);
   console.log('OK browser interactions, persistence and cache');
  }finally{await browser.close();}

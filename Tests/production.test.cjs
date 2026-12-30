@@ -5,14 +5,14 @@ const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
 const extract=(a,b)=>{const start=html.indexOf(a), end=html.indexOf(b,start+1);assert.ok(start>=0&&end>start,a);return html.slice(start,end);};
 const els=new Map(),writes=new Map();
 function el(tag='div'){
- const o={tagName:tag.toUpperCase(),children:[],attrs:{},dataset:{},className:'',textContent:'',hidden:false,open:false,classList:{values:new Set(),toggle(k,v){v?this.values.add(k):this.values.delete(k);},contains(k){return this.values.has(k);},add(k){this.values.add(k);}},append(...children){this.children.push(...children);},replaceChildren(){this.children=[];},setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];if(k==='value')delete this.value;},querySelectorAll(){return [];}};
+ const o={tagName:tag.toUpperCase(),children:[],attrs:{},dataset:{},className:'',textContent:'',hidden:false,open:false,classList:{values:new Set(),toggle(k,v){v?this.values.add(k):this.values.delete(k);},contains(k){return this.values.has(k);},add(k){this.values.add(k);}},append(...children){this.children.push(...children);},replaceChildren(){this.children=[];},setAttribute(k,v){this.attrs[k]=v;},hasAttribute(k){return k==='value'?Object.hasOwn(this,'value'):Object.hasOwn(this.attrs,k);},removeAttribute(k){delete this.attrs[k];if(k==='value')delete this.value;},querySelectorAll(){return [];}};
  return o;
 }
 const $=id=>{if(!els.has(id))els.set(id,el());return els.get(id);};
 const context=vm.createContext({$,localStorage:{setItem:(k,v)=>writes.set(k,v)},remoteKeyCapture:null,renderRemoteKeys(){},remoteSending:false,rsOnline:()=>true,document:{createElement:el},page16:'library',scripts:[{id:'one',name:'Guion <uno>',text:'primera prueba',folder:''}],folders:[],prefs:{speed:180},folderOptions(){},count:s=>s.split(' ').length,spoken16:s=>s,duration:s=>String(s),notice(){},openReader(){},edit(){},download16(){},commitScripts(){return true},uid:()=> 'new',confirm:()=>false});
 const run=src=>vm.runInContext(src,context);
 run(extract('function psSetCompact(', '\ntry{psSetCompact('));
-run(extract('function remoteStatus(', '\nfunction remoteUI('));
+run(extract('function pfSet(', '\nfunction remoteUI('));
 run(extract('function remoteRender(row)', '\nfunction remoteExecute('));
 run(extract('function showList()', 'function edit(s)'));
 let checks=0;function ok(value,msg){assert.ok(value,msg);checks++;console.log('OK',msg);}
